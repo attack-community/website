@@ -1,13 +1,24 @@
 ---
 layout: page
-title: 2026 EU MITRE ATT&CK® Community Workshop
+title: 2027 EU MITRE ATT&CK® Community Workshop
 ---
+**Save the Date | 19 May 2027**
 
-The **2026 EU MITRE ATT&CK® Community Workshop** has taken place on **6 May 2026**, hosted by EUROCONTROL in collaboration with the Centre for Cybersecurity Belgium, the MITRE Center for Threat-Informed Defense and MITRE ATT&CK. The slide decks of the presentations at the event can be downloaded via the following link:
+Mark your calendar! The **2027 EU MITRE ATT&CK® Community Workshop** is coming back on **19 May 2027**!
+<br>
+Hosted by **EUROCONTROL**, in collaboration with the **Centre for Cybersecurity Belgium (CCB)**, the **MITRE Center for Threat-Informed Defense** and **MITRE ATT&CK**, the workshop will once again bring together the European cybersecurity community to exchange knowledge, share experiences and explore practical applications of MITRE ATT&CK.
+<br>
+**Don't miss out!**
 
-<a href="https://web.tresorit.com/l/rLqwl#wKl-A9uE-vSAbQJ_t1iKZw">Presentations at the 2026 EU MITRE ATT&CK Community Workshop</a>
+- **Save your seat**: [Register now](https://www.eurocontrol.int/event/2027-eu-mitre-attckr-community-workshop) to secure your place and block your calendar.
+- **Take the stage**: Have an interesting use case, practical experience or innovative approach to share? Submit your presentation proposal when registering!
+- **Get inspired**: Browse the [2026 workshop presentations](https://web.tresorit.com/l/rLqwl#wKl-A9uE-vSAbQJ_t1iKZw) to discover what was covered last year.
 
-## Agenda
+**The 2027 programme is coming soon!** 
+<br>
+In the meantime, explore the **2026 workshop agenda below** for a preview of the topics and insights you can expect.
+
+## 2026 Agenda
 
 |    | Timing        | Title                                                                                                 | First name      | Last name            |    Organisation                                                        |
 |----|---------------|-------------------------------------------------------------------------------------------------------|-----------------|----------------------|------------------------------------------------------------------------|
@@ -41,7 +52,7 @@ The **2026 EU MITRE ATT&CK® Community Workshop** has taken place on **6 May 202
 |    | 17:10 - 18:30 | DRINK                                                                                                 |                 |                      |                                                                        |
 
 <br>
-We look forward to welcoming you back for the 2027 edition!
+We look forward to welcoming you back to the 2027 edition!
 <br>
 
 
